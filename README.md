@@ -99,7 +99,7 @@ cd MediLaboApp
 docker-compose up --build
 ```
 
-Démarre les 7 conteneurs : SQL Server, MongoDB, AuthService, PatientService, NoteService, DiabetesRiskService, Gateway, Frontend.
+Démarre les 8 conteneurs : SQL Server, MongoDB, AuthService, PatientService, NoteService, DiabetesRiskService, Gateway, Frontend.
 
 | Service | Adresse |
 |---|---|
