@@ -154,7 +154,6 @@ Collection `Notes` contenant : `PatientId, PatientName, NoteText`.
 ## 🌿 Green Code — actions appliquées
 
 - **Async/await systématique** sur tous les appels I/O (base de données, HTTP) pour ne pas bloquer de threads inutilement
-- **Requêtes ciblées** (projections LINQ) au lieu de charger des entités complètes non nécessaires
 - **Base normalisée 3NF** : pas de donnée redondante ni dérivée stockée
 - **Appels API en parallèle** côté Frontend (patient, notes, risque chargés simultanément, pas en séquentiel)
 - **Images Docker multi-stage** : image finale en runtime `aspnet` seul, sans le SDK complet
